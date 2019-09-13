@@ -8,7 +8,9 @@
 6. Покрыть методы логики Unit тестами.
 7. Frontend написать правила оформления на JS, CSS, HTML.
 ### Макет сайта выглядит так:
-![image](https://drive.google.com/file/d/1QgXK6REl-eIeS7pWjQ63_2bXPQXyUEj9/view?usp=sharing)![image](https://drive.google.com/file/d/1ujMIOwgsrfK9-ZCDBGAteGm7yEkz_Ji-/view?usp=sharing)![image](https://drive.google.com/file/d/14EP_J6II6W0DNNJCWl72nKfSI0zMRmJ9/view?usp=sharing)
+![image](https://drive.google.com/file/d/1QgXK6REl-eIeS7pWjQ63_2bXPQXyUEj9/view?usp=sharing)
+![image](https://drive.google.com/file/d/1ujMIOwgsrfK9-ZCDBGAteGm7yEkz_Ji-/view?usp=sharing)
+![image](https://drive.google.com/file/d/14EP_J6II6W0DNNJCWl72nKfSI0zMRmJ9/view?usp=sharing)
 ## Для работы над проектом нам понадобится:
 1. MVC, SQLserver + Entity Framework.
 2. Определится с порядком работы с БД (DB_first/code_firs) смею предложить что второй вариант будет более удовлетворять современным требованиям.
