@@ -8,7 +8,7 @@
 6. Покрыть методы логики Unit тестами.
 7. Frontend написать правила оформления на JS, CSS, HTML.
 ### Макет сайта выглядит так:
-![pregame](https://drive.google.com/open?id=1r2mraLLSaSQS8lIQvUw7QBXGMtLMgbAC/pregame.jpg)
+![pregame](https://drive.google.com/file/d/1pxtGLJktkQImfgTG-YnpR8be0R4a6GlO/view?usp=sharing/pregame.jpg)
 ## Для работы над проектом нам понадобится:
 1. MVC, SQLserver + Entity Framework.
 2. Определится с порядком работы с БД (DB_first/code_firs) смею предложить что второй вариант будет более удовлетворять современным требованиям.
